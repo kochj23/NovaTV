@@ -1,5 +1,7 @@
 # NovaTV
 
+> **What is Nova?** Read [This Is Nova](https://nova.digitalnoise.net/nova/this-is-nova/): everything she is, runs on, senses, controls, makes and guards, on one page.
+
 tvOS dashboard for [Nova](https://github.com/kochj23/nova) AI infrastructure. Displays real-time system health, service status, journal publishing pipeline, and Big Brother oversight on Apple TV — pulling live data from nova-control-web via WebSocket push.
 
 Written by Jordan Koch.
